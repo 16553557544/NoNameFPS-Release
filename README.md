@@ -4,7 +4,7 @@
 
 ## 怎么装
 
-1. 在 [Releases](../../releases) 页面下载 **`NNF-Setup.exe`**（唯一的单文件安装器，约 34 KB）。
+1. 在 [Releases](../../releases) 页面下载 **`NNF-Setup.exe`**（唯一的单文件安装器，约 0.76 MB，窗口与文件图标为 NNF 图标）。
 2. 双击运行，按向导点「下一步」→ 确认安装目录（默认 `D:\NONAMEFPS`）→ 点「安装」。
 3. 安装器会自动从本仓库的 Release 下载 4 个分片（`payload.zip.001` ~ `payload.zip.004`，共约 2.77 GB），逐片做 SHA-256 校验，合并后解压。
 4. 装好后桌面有 `NONAMEFPS` 快捷方式（开始菜单快捷方式默认不建，想要可以在向导里勾）。
