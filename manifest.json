@@ -1,0 +1,28 @@
+{
+  "name": "NONAMEFPS",
+  "version": "1.1.0",
+  "tag": "v1.1.0",
+  "repo": "16553557544/NoNameFPS-Release",
+  "payloadSize": 2610740917,
+  "payloadSha256": "c21573d56c2eb0710f906cc5f57350b6593c658b18cc01eed10a40dde75ddfde",
+  "slices": [
+    {
+      "name": "payload.zip.001",
+      "size": 943718400,
+      "sha256": "04a88636ee39b9ef2a9cf40e159c235437a12473f03592ae1c955ede18f6b14c",
+      "url": "https://github.com/16553557544/NoNameFPS-Release/releases/download/v1.1.0/payload.zip.001"
+    },
+    {
+      "name": "payload.zip.002",
+      "size": 943718400,
+      "sha256": "9744064a5cfa2ac30fc6e2ec8b88ec3d5930b33101e443f5744050413cd8ba96",
+      "url": "https://github.com/16553557544/NoNameFPS-Release/releases/download/v1.1.0/payload.zip.002"
+    },
+    {
+      "name": "payload.zip.003",
+      "size": 723304117,
+      "sha256": "f32fe579177e273d40022dc4d87bcb690ed2bcb4f0d3d97c4c767036688dba81",
+      "url": "https://github.com/16553557544/NoNameFPS-Release/releases/download/v1.1.0/payload.zip.003"
+    }
+  ]
+}
